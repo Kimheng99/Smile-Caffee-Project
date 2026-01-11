@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Koulen&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<style>
+.menu-container{
+    /* background-color: aqua; */
+    width: 100%;
+    overflow: hidden;
+    
+}
+.box-title {
+    width: 100%;
+    height: 10vh;
+    /* background-color: chartreuse; */
+    padding: 10px;
+}
+.box-title h1 {
+   color: rgb(93, 48, 3);
+}
+.menu-container .menu-box {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    /* background-color: brown; */
+    padding: 2%;
+    
+}
+.menu-container .menu-box .box-left{
+    width: 21%;
+    height: 300px;
+    /* background-color: rebeccapurple; */
+    margin-right: 2%;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 5px 3px 3px 1px rgb(179, 174, 174);
+}
+.menu-container .menu-box .box-left .left-captain {
+    width: 100%;
+    height: 19%;
+    margin-bottom: 1%;
+    /* background-color: azure; */
+    display: flex;
+    /* text-align: center; */
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: row;
+    cursor: pointer;
+    user-select: none;
+}
+.menu-container .menu-box .box-left .left-captain:hover {
+    opacity: 0.5;
+}
+.menu-container .menu-box .box-left .left-captain i {
+    font-size: 24px;
+    margin-bottom: 10px;
+    margin-right: 5px ;
+}
+.menu-container .menu-box .box-right{
+    width: 77% ;
+    overflow: hidden;
+    /* background-color: antiquewhite; */
+}
+.box-right .list-top-sell .cart-top-sell .box-img {
+    width: 100%;
+    height: 60%;
+}
+.box-right .list-top-sell .cart-top-sell .des {
+    height: 20%;
+}
+.navbar ul li:nth-child(2){
+    background-color: rgb(246, 195, 128);
+    transition: 0.7s;
+}
+.navbar ul li:nth-child(2):hover{
+    transform: scale(1.2);
+  }
+</style>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="/Asset/caffee-logo.jpg" alt="">
+                <p>Smile Caffee.</p>
+            </div>
+            <div class="search-buttom">
+                
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="input-buttom" placeholder="Search">
+            </div>
+            <div class="navbar">
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="">Menu</a></li>
+                    <li><a href="/index2.html">About Us</a></li>
+                    <li><a href="/index3.html">Contact</a></li>
+                    <li class="order">
+                        <a href="/index4.html">
+                            <div class="cicle"></div>
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </a>
+                        
+                        
+                    </li>
+                </ul>
+            </div>
+        </div>
+       
+    </header>
+    <div class="menu-container">
+        <div class="box-title">
+            <h1>Our Menu</h1>
+            <p>Our offerings reflect our commitment to quality, community, and intention. </p>
+        </div>
+        <div class="menu-box">
+            <div class="box-left">
+                <div class="left-captain"><h2>Menu Categories</h2></div>
+                <div class="left-captain"><i class="fa-solid fa-mug-hot"></i><h3>Specialty Coffee</h3></div>
+                <div class="left-captain"><i class="fa-solid fa-leaf"></i><h3>Tea & Infusions</h3></div>
+                <div class="left-captain"><i class="fa-solid fa-cake-candles"></i><h3>Fresh Pastries</h3></div>
+                <div class="left-captain"><i class="fa-solid fa-burger"></i><h3>Sandwiches & Salads</h3></div>
+            </div>
+            <div class="box-right">
+                <div class="top-sell">
+                    <div  class="captain-top">
+                        <h1>Specialty Coffee</h1>
+                    </div>
+                    <div class="list-top-sell">
+                        <div data-aos="zoom-in"  class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/hot-cafe.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Hot Cafee</p></div>
+                            <div class="des"><p>Rich and aromatic hot coffee brewed from carefully selected beans, perfect for warming your day and boosting your energy.</p></div>
+                            <div class="price"><p>3$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/americano.JPG" alt="">
+                            </div>
+                            <div class="title"><p>Americano</p></div>
+                            <div class="des"><p>A smooth blend of espresso and hot water, delivering a bold coffee flavor with a clean and balanced finish.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/ice-cafe.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Iced Matcha Latte</p></div>
+                            <div class="des"><p>Creamy cold milk blended with high-quality matcha, creating a refreshing drink with a smooth and earthy taste.</p></div>
+                            <div class="price"><p>3.5$</p></div>
+                        </div>
+                    </div>
+                    <div  class="list-top-sell">
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/frep-cafe.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Caramel Iced Coffee</p></div>
+                            <div class="des"><p>Chilled coffee mixed with milk and topped with sweet caramel sauce for a smooth, indulgent flavor.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cafe-with-salt.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Iced Mocha Latte</p></div>
+                            <div class="des"><p>A perfect mix of espresso, milk, and chocolate, served over ice for a rich and refreshing coffee experience.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/ice-late.jpeg" alt="">
+                            </div>
+                            <div class="title"><p>Iced Latte</p></div>
+                            <div class="des"><p>Cold milk combined with espresso and ice, offering a light, smooth, and refreshing coffee taste.</p></div>
+                            <div class="price"><p>1.5$</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="top-sell">
+                    <div  class="captain-top">
+                        <h1>Tea & Infusions</h1>
+                    </div>
+                    <div class="list-top-sell">
+                        <div data-aos="zoom-in"  class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/tea-cup-pictures-vvg3rebr0s69lnyg.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Hot Lemon Tea</p></div>
+                            <div class="des"><p>Warm black tea infused with fresh lemon, offering a soothing and refreshing taste perfect for relaxation.</p></div>
+                            <div class="price"><p>3$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/orange-tea.jpeg" alt="">
+                            </div>
+                            <div class="title"><p>Iced Lemon Tea</p></div>
+                            <div class="des"><p>Chilled black tea mixed with fresh lemon slices and ice, delivering a cool, crisp, and refreshing flavor.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/macha.webp" alt="">
+                            </div>
+                            <div class="title"><p>Matcha Latte</p></div>
+                            <div class="des"><p>Smooth milk blended with premium matcha powder, creating a creamy drink with a natural and calming taste.</p></div>
+                            <div class="price"><p>3.5$</p></div>
+                        </div>
+                    </div>
+                    <div  class="list-top-sell">
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/mile-tea.jpeg" alt="">
+                            </div>
+                            <div class="title"><p>Brown Sugar Milk Tea</p></div>
+                            <div class="des"><p>Rich milk tea layered with brown sugar syrup and chewy tapioca pearls for a sweet and satisfying experience.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/orange-juice.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Fresh Orange Juice</p></div>
+                            <div class="des"><p>Freshly squeezed oranges served cold, packed with natural sweetness and refreshing citrus flavor.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/stubury-tea.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Strawberry Milk Tea</p></div>
+                            <div class="des"><p>Creamy milk tea blended with fresh strawberry flavor and chewy pearls, sweet, fruity, and refreshing.</p></div>
+                            <div class="price"><p>1.5$</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="top-sell">
+                    <div  class="captain-top">
+                        <h1>Fresh Pastries</h1>
+                    </div>
+                    <div class="list-top-sell">
+                        <div data-aos="zoom-in"  class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake1.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Apple Cream Cake</p></div>
+                            <div class="des"><p>Soft sponge cake layered with fresh apple filling and light cream, offering a sweet and fruity flavor.</p></div>
+                            <div class="price"><p>3$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake2.png" alt="">
+                            </div>
+                            <div class="title"><p>Caramel Bundt Cake</p></div>
+                            <div class="des"><p>Moist vanilla cake drizzled with rich caramel sauce and topped with crunchy nuts for a comforting taste.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake3.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Honey Nut Cake</p></div>
+                            <div class="des"><p>Fluffy cake topped with creamy frosting, honey drizzle, and crunchy nuts for a perfectly balanced sweetness.</p></div>
+                            <div class="price"><p>3.5$</p></div>
+                        </div>
+                    </div>
+                    <div  class="list-top-sell">
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake4.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Carrot Cream Cake</p></div>
+                            <div class="des"><p>Moist carrot cake layered with smooth cream cheese frosting and spiced flavors, rich and satisfying.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake5.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Lemon Cheesecake</p></div>
+                            <div class="des"><p>Creamy cheesecake with a buttery crust and fresh lemon flavor, smooth, tangy, and refreshing.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/cake.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Chocolate Layer Cake</p></div>
+                            <div class="des"><p>Rich chocolate sponge layered with smooth cream, served perfectly with coffee for a classic dessert experience.</p></div>
+                            <div class="price"><p>1.5$</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="top-sell">
+                    <div  class="captain-top">
+                        <h1>Sandwiches & Salads</h1>
+                    </div>
+                    <div class="list-top-sell">
+                        <div data-aos="zoom-in"  class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/sanwik1.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Veggie Club Sandwich</p></div>
+                            <div class="des"><p>Whole-grain bread layered with fresh vegetables, creamy spread, and savory filling for a hearty, healthy bite.</p></div>
+                            <div class="price"><p>3$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/sankwik2.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Chicken Salad Burger</p></div>
+                            <div class="des"><p>Soft bun filled with creamy chicken salad, fresh lettuce, and light seasoning for a smooth and satisfying taste.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/sankwik3.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Egg Salad Sandwich</p></div>
+                            <div class="des"><p>Whole-wheat bread stacked with creamy egg salad, fresh greens, and rich flavors, perfect for a filling meal.</p></div>
+                            <div class="price"><p>3.5$</p></div>
+                        </div>
+                    </div>
+                    <div  class="list-top-sell">
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/salad1.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Roasted Vegetable Salad</p></div>
+                            <div class="des"><p>Fresh mixed greens tossed with roasted vegetables and light dressing, colorful, nutritious, and flavorful.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/salad2.webp" alt="">
+                            </div>
+                            <div class="title"><p>Wedge Salad</p></div>
+                            <div class="des"><p>Crisp lettuce wedge topped with creamy dressing, fresh tomatoes, and herbs for a classic refreshing salad.</p></div>
+                            <div class="price"><p>2.5$</p></div>
+                        </div>
+                        <div data-aos="zoom-in" class="cart-top-sell">
+                            <div class="box-img">
+                                <img src="/Asset/salad3.jpg" alt="">
+                            </div>
+                            <div class="title"><p>Crispy Chicken Salad</p></div>
+                            <div class="des"><p>Fresh lettuce mixed with crispy chicken pieces, cherry tomatoes, and creamy dressing for a crunchy, satisfying dish.</p></div>
+                            <div class="price"><p>1.5$</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+     <div class="foot-top">
+        <div class="foot-box1">
+            <h1>The Cozy Bean</h1>
+            <p>Your daily ritual, perfected.</p>
+            <div class="foot-icon">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+        <div class="foot-box1">
+            <h1>Contact Us</h1>
+            <p>123 Coffee lane , Banglades, CA</p>
+            <p>(+855)966448345</p>
+            <p>nutkimheng000@gmail.com</p>
+            
+        </div>
+     </div>
+     <hr>
+     <div class="foot-down">
+        <p>&copy; 2024 The Cozy Bean. All Rights Reserved.</p>
+     </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+</body>
+
+</html>

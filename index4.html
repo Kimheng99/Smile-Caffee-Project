@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Koulen&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<style>
+    .navbar ul li:nth-child(5){
+    background-color: rgb(246, 195, 128);
+    transition: 0.7s;
+}
+  .navbar ul li:nth-child(5):hover{
+    transform: scale(1.2);
+  }
+</style>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="/Asset/caffee-logo.jpg" alt="">
+                <p>Smile Caffee.</p>
+            </div>
+            <div class="search-buttom">
+                
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="input-buttom" placeholder="Search">
+            </div>
+            <div class="navbar">
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/index1.html">Menu</a></li>
+                    <li><a href="/index2.html">About Us</a></li>
+                    <li><a href="/index3.html">Contact</a></li>
+                    <li id="orderBtn"  class="order">
+                        <a id="orderBtn" href="" class="order-btn">
+                            <div class="cicle"></div>
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </a>
+                        
+                        
+                    </li>
+                </ul>
+            </div>
+        </div>
+       
+    </header>
+    
+        <section class="order-focus" id="orderFocus">
+        <div class="order-container">
+
+            
+            <div class="order-card">
+            <img src="/Asset/cafe-with-salt.jpg" alt="Cafe Food">
+
+            <h3>Freshly Made, Just for You</h3>
+            <p>
+                Enjoy our delicious food and drinks from the comfort of your home
+                or office. Available for pickup and delivery.
+            </p>
+
+            <button class="secondary-btn">Start Your Order</button>
+            </div>
+
+            
+            <div class="order-form">
+            <h2>Bring Our Cafe to Your Event</h2>
+            <p>
+                Planning a meeting, party, or special event? Let us handle the food
+                with our fresh and delicious catering options.
+            </p>
+
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Your name">
+
+                <label>Email</label>
+                <input type="email" placeholder="you@example.com">
+
+                <div class="two-input">
+                <div>
+                    <label>Phone Number</label>
+                    <input type="text" placeholder="Phone number">
+                </div>
+
+                <div>
+                    <label>Event Date</label>
+                    <input type="date">
+                </div>
+                </div>
+
+                <label>Message / Details</label>
+                <textarea rows="5" placeholder="Tell us about your event..."></textarea>
+
+                <button class="primary-btn">Submit Inquiry</button>
+            </form>
+            </div>
+
+        </div>
+        </section>
+
+
+            </div>
+    
+   <footer>
+     <div class="foot-top">
+        <div class="foot-box1">
+            <h1>The Smile Caffee</h1>
+            <p>Your daily ritual, perfected.</p>
+            <div class="foot-icon">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+        <div class="foot-box1">
+            <h1>Contact Us</h1>
+            <p>123 Coffee lane , Banglades, CA</p>
+            <p>(+855)966448345</p>
+            <p>nutkimheng000@gmail.com</p>
+            
+        </div>
+     </div>
+     <hr>
+     <div class="foot-down">
+        <p>&copy; 2024 The Cozy Bean. All Rights Reserved.</p>
+     </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+      
+        
+
+    </script>
+</body>
+
+</html>
